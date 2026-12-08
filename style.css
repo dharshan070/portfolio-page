@@ -87,5 +87,38 @@ header {
   justify-content: center;
   padding: 80px 4%;
 
-  background: linear-gradient(30deg, rgb(151, 206, 226), rgb(56, 91, 111));
+  background:
+    linear-gradient(90deg, rgb(151, 206, 226, 0.65), rgb(56, 91, 111, 0.55)), url('hero.jpg');
+  background-size: cover;
+  background-position: center;
 }
+
+.hero-content {
+  min-width: 650px;
+  transition: slideup 1s ease;
+}
+
+.intro{
+  letter-spacing: 4px;
+  color:hsl(205, 100%, 50%)
+}
+
+.hero h1{
+  font-size: 55px;
+  line-height: 1.2;
+  margin-bottom: 20px 0;
+}
+
+.hero span {
+  color:hsl(205, 100%, 50%)
+}
+
+.hero-content p {
+  margin-bottom: 20px;
+  color: rgb(0, 94, 255)
+}
+
+.hero-btns {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;} 
